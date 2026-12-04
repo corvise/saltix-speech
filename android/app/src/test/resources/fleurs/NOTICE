@@ -1,0 +1,8 @@
+Two recordings of FLEURS (Google; https://huggingface.co/datasets/google/fleurs), licensed under the Creative Commons
+Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/), each converted to 16 kHz mono
+PCM of 16 bits and otherwise as it is there:
+
+  ru.wav   ru_ru, validation   "О первых случаях заболевания в этом сезоне было сообщено в июле."
+  en.wav   en_us, validation   "The major religion in Moldova is Orthodox Christian."
+
+They are what this program's tests of recognition itself hear.

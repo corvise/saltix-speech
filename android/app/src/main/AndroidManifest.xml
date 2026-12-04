@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The whole program is one service. It asks for no permission: it reaches no network and no storage, starts nothing
+  and shows nothing, and hears only the audio whoever binds it hands over (README.md).
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name">
+
+        <service
+            android:name=".SpeechService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="io.saltix.speech.SPEECH" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>
